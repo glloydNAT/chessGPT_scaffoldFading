@@ -1,0 +1,14 @@
+data/
+out-base/
+out-arm-a/
+out-arm-b/
+out-arm-c/
+plots/
+*.bin
+*.npy
+*.pt
+*.safetensors
+*.pkl
+*.json
+__pycache__/
+.DS_Store
