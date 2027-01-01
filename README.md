@@ -47,6 +47,12 @@ All three arms remained at warm-up stage `Skill0_d1` (`approx_elo: 800`, `score_
 
 *\*Unassisted legality peaked at Cycle 2 for Arm B (71.35%) and Arm C (74.16%) before collapsing to 0.00% by Cycle 4 (Arm B) and Cycle 6 (Arm C).*
 
+![Elo Progression](plots/elo_progression.png)
+![Unassisted Legality vs. Crutch](plots/legality_vs_crutch.png)
+![Gauntlet Score and Validation Loss](plots/score_and_val_loss.png)
+![Scaffolding Brittleness](plots/scaffolding_brittleness.png)
+![Layer 4 Probe Accuracy Over Cycles](plots/probe_accuracy.png)
+
 ### Layer-by-Layer Linear Probes (`results/probe_layers.json`)
 
 | Arm | L0 | L1 | L2 | L3 | L4 | L5 (Overall / Occ) |
@@ -54,6 +60,8 @@ All three arms remained at warm-up stage `Skill0_d1` (`approx_elo: 800`, `score_
 | **Arm A** | 67.51% / 34.35% | 68.84% / 36.71% | 68.82% / 37.04% | 69.05% / 37.41% | 69.33% / 38.33% | 70.17% / **40.45%** |
 | **Arm B** | 67.30% / 34.12% | 68.46% / 35.70% | 68.55% / 36.21% | 68.76% / 36.58% | 69.00% / 37.08% | 70.31% / 40.41% |
 | **Arm C** | 68.07% / 35.00% | 68.95% / 36.67% | 68.95% / 37.19% | 69.21% / 37.42% | 69.41% / 37.84% | **70.47%** / 39.67% |
+
+![Layer-by-Layer Probe Curves](plots/layer_probe_curves.png)
 
 ### Counterfactual Piece-Deletion Interventions (`results/intervention_results.json`)
 
@@ -63,6 +71,8 @@ Layer 4 (`alpha = 2.0`, `total_samples = 405`). Only **Arm A** has recorded entr
 | :--- | :---: | :---: | :---: | :---: |
 | **Arm A** | 47.65% | 29.14% | 49.14% | 32.59% |
 
+![Counterfactual Piece-Deletion Interventions](plots/counterfactual_interventions.png)
+
 ### Sparse Autoencoder Sweep (`results/sae_results.json`, Layer 4, `alpha = 0.00086`)
 
 | Arm | L0 Sparsity | Unexplained Variance | Dead Features | KL @ `k=1` | KL @ `k=64` |
@@ -70,6 +80,9 @@ Layer 4 (`alpha = 2.0`, `total_samples = 405`). Only **Arm A** has recorded entr
 | **Arm A** | 182.23 | **6.56%** | **54.82%** | 5.5408 | 0.0053 |
 | **Arm B** | 170.78 | 26.15% | 68.49% | 0.0000 | 0.0000 |
 | **Arm C** | 181.39 | 31.31% | 67.45% | 0.0000 | 0.0000 |
+
+![SAE Sparsity vs. Unexplained Variance](plots/sae_sparsity_tradeoff.png)
+![SAE Causal Steering KL Divergence](plots/sae_steering.png)
 
 ---
 
