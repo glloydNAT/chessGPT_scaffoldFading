@@ -7,6 +7,7 @@ import argparse
 import json
 import os
 import pickle
+import re
 
 import numpy as np
 import torch
@@ -62,9 +63,10 @@ def evaluate_interventions(
         board = chess.Board()
         raw = pgn_str[1:].strip() if pgn_str.startswith(";") else pgn_str.strip()
         for tok in raw.split():
-            if tok.endswith(".") and tok[:-1].isdigit():
+            if "." in tok and tok.rstrip(".").isdigit():
                 continue
-            san = tok.split(".", 1)[1] if ("." in tok and tok.split(".", 1)[0].isdigit()) else tok
+            m = re.match(r"^\d+\.+(.+)$", tok)
+            san = m.group(1) if m else tok
             try:
                 board.push_san(san)
             except Exception:

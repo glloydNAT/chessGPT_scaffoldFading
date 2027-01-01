@@ -1,14 +1,22 @@
+# Experiment data and model artifacts
 data/
-out-base/
-out-arm-a/
-out-arm-b/
-out-arm-c/
-plots/
+out-*/
 *.bin
 *.npy
 *.pt
 *.safetensors
+*.npz
+*.pgn*
 *.pkl
-*.json
+
+
+
+# Python / OS / Editor
 __pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
 .DS_Store
+.env
+.venv/
+venv/

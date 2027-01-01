@@ -1,0 +1,7 @@
+torch>=2.0
+numpy
+python-chess
+safetensors
+scikit-learn
+matplotlib
+zstandard

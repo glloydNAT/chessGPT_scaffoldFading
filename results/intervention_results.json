@@ -1,0 +1,13 @@
+{
+  "layer": 4,
+  "alpha": 2.0,
+  "arm_a": {
+    "orig_board_no_int": 0.4765,
+    "mod_board_no_int": 0.2914,
+    "orig_board_with_int": 0.4914,
+    "mod_board_with_int": 0.3259,
+    "total_samples": 405
+  },
+  "arm_b": {},
+  "arm_c": {}
+}

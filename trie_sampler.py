@@ -1,6 +1,12 @@
 """
-Board encoding (832-dim binary vector) and prefix-trie constrained move sampler.
+Board encoding (832-dim binary vector) and prefix-trie constrained move sampler (v2).
 Supports both single-game sampling and GPU-batched sampling across 32-64 parallel games.
+
+v2 Fixes:
+  - Adds `pad_to_full_ctx` (default False for Arm A unpadded PGN; True for Arms B & C)
+    so batched inference left-pads `batch_x` to `block_size - 1` (matching `prefixes.npy`
+    training positional embeddings 1:1, both when `use_board_vec=True` and during
+    unassisted `use_board_vec=False` cross-evaluation).
 """
 
 import numpy as np
@@ -82,11 +88,10 @@ class MoveTrie:
         return node.get("__end__", None)
 
 
-def _encode_prompt_window(prompt_str, stoi, block_size, reserve_for_board=False):
-    max_len = block_size - 1 if reserve_for_board else block_size
+def _encode_prompt_window(prompt_str, stoi, max_ctx):
     ids = [stoi[c] for c in prompt_str if c in stoi]
-    if len(ids) > max_len:
-        ids = ids[-max_len:]
+    if len(ids) > max_ctx:
+        ids = ids[-max_ctx:]
     return ids
 
 
@@ -99,25 +104,30 @@ def predict_move_constrained(
     itos,
     board_vec=None,
     temperature=1.0,
+    pad_to_full_ctx=False,
     device="cuda",
 ):
     """Single-board prefix-trie constrained move prediction."""
     legal_sans = [(board.san(m), m) for m in board.legal_moves]
     trie = MoveTrie(legal_sans, stoi)
     block_size = model.config.block_size
-    ctx_ids = _encode_prompt_window(
-        prompt_str, stoi, block_size, reserve_for_board=(board_vec is not None)
-    )
+    max_ctx = block_size - 1 if (board_vec is not None or pad_to_full_ctx) else block_size
+    ctx_ids = _encode_prompt_window(prompt_str, stoi, max_ctx)
     if board_vec is not None:
         board_vec = board_vec.to(device)
+    space_id = stoi[" "]
 
     generated_ids = []
     for _ in range(12):  # Max SAN length
         allowed = trie.allowed_tokens(generated_ids)
         if not allowed:
             break
-        cur_ids = (ctx_ids + generated_ids)[-(block_size - (1 if board_vec is not None else 0)) :]
-        x = torch.tensor([cur_ids], dtype=torch.long, device=device)
+        cur_ids = (ctx_ids + generated_ids)[-max_ctx:]
+        if pad_to_full_ctx and len(cur_ids) < max_ctx:
+            padded = [space_id] * (max_ctx - len(cur_ids)) + cur_ids
+            x = torch.tensor([padded], dtype=torch.long, device=device)
+        else:
+            x = torch.tensor([cur_ids], dtype=torch.long, device=device)
         logits, _ = model(x, board_vec=board_vec)
         next_logits = logits[0, -1, :]
 
@@ -148,18 +158,25 @@ def predict_moves_batched(
     use_board_vec=True,
     use_trie=True,
     temperature=1.0,
+    pad_to_full_ctx=None,
     device="cuda",
 ):
     """
     Batched GPU move prediction across N active games in parallel.
     Returns a list of (san_or_raw_str, chess.Move_or_None) per game.
+
+    If `pad_to_full_ctx` is True (or None and `use_board_vec=True`), always left-pads
+    `batch_x` to `block_size - 1` so positional indices match `prefixes.npy` shards 1:1.
     """
     n = len(boards)
     if n == 0:
         return []
 
+    if pad_to_full_ctx is None:
+        pad_to_full_ctx = bool(use_board_vec)
+
     block_size = model.config.block_size
-    max_ctx = block_size - 1 if use_board_vec else block_size
+    max_ctx = block_size - 1 if (use_board_vec or pad_to_full_ctx) else block_size
     space_id = stoi[" "]
 
     tries = []
@@ -173,10 +190,7 @@ def predict_moves_batched(
         arr = np.stack([board_to_array(b) for b in boards], axis=0)
         board_tensor = torch.from_numpy(arr).to(device=device, non_blocking=True)
 
-    contexts = [
-        _encode_prompt_window(p, stoi, block_size, reserve_for_board=use_board_vec)
-        for p in prompt_strs
-    ]
+    contexts = [_encode_prompt_window(p, stoi, max_ctx) for p in prompt_strs]
     gen_ids = [[] for _ in range(n)]
     done = [False] * n
     results = [None] * n
@@ -187,12 +201,11 @@ def predict_moves_batched(
             break
 
         seqs = [(contexts[i] + gen_ids[i])[-max_ctx:] for i in active_indices]
-        max_len = max(len(s) for s in seqs)
-        pad_id = space_id
-        batch_x = torch.full((len(active_indices), max_len), pad_id, dtype=torch.long, device=device)
+        target_len = max_ctx if pad_to_full_ctx else max(len(s) for s in seqs)
+        batch_x = torch.full((len(active_indices), target_len), space_id, dtype=torch.long, device=device)
         # Left-pad so the last token is always at index -1
         for row_idx, s in enumerate(seqs):
-            batch_x[row_idx, max_len - len(s) :] = torch.tensor(s, dtype=torch.long, device=device)
+            batch_x[row_idx, target_len - len(s) :] = torch.tensor(s, dtype=torch.long, device=device)
 
         b_sub = board_tensor[active_indices] if board_tensor is not None else None
         logits, _ = model(batch_x, board_vec=b_sub)

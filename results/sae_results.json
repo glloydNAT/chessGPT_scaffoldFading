@@ -1,0 +1,351 @@
+{
+  "layer": 4,
+  "arm_a": {
+    "sweep": [
+      {
+        "alpha": 0.0003,
+        "l0_sparsity": 176.97,
+        "unexplained_variance": 0.0615,
+        "dead_feature_pct": 53.26
+      },
+      {
+        "alpha": 0.00086,
+        "l0_sparsity": 182.23,
+        "unexplained_variance": 0.0656,
+        "dead_feature_pct": 54.82,
+        "steering_curve": [
+          {
+            "k_features": 1,
+            "mean_edit_magnitude": 0.6909,
+            "kl_divergence": 5.5408
+          },
+          {
+            "k_features": 2,
+            "mean_edit_magnitude": 0.9371,
+            "kl_divergence": 5.3537
+          },
+          {
+            "k_features": 4,
+            "mean_edit_magnitude": 1.2291,
+            "kl_divergence": 5.0163
+          },
+          {
+            "k_features": 8,
+            "mean_edit_magnitude": 1.586,
+            "kl_divergence": 4.5817
+          },
+          {
+            "k_features": 16,
+            "mean_edit_magnitude": 1.9979,
+            "kl_divergence": 3.6373
+          },
+          {
+            "k_features": 32,
+            "mean_edit_magnitude": 2.5005,
+            "kl_divergence": 1.5329
+          },
+          {
+            "k_features": 64,
+            "mean_edit_magnitude": 3.048,
+            "kl_divergence": 0.0053
+          },
+          {
+            "k_features": 128,
+            "mean_edit_magnitude": 3.5046,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 256,
+            "mean_edit_magnitude": 3.6511,
+            "kl_divergence": 0.0
+          }
+        ]
+      },
+      {
+        "alpha": 0.002,
+        "l0_sparsity": 173.02,
+        "unexplained_variance": 0.067,
+        "dead_feature_pct": 50.91
+      }
+    ],
+    "steering_curve": [
+      {
+        "k_features": 1,
+        "mean_edit_magnitude": 0.6909,
+        "kl_divergence": 5.5408
+      },
+      {
+        "k_features": 2,
+        "mean_edit_magnitude": 0.9371,
+        "kl_divergence": 5.3537
+      },
+      {
+        "k_features": 4,
+        "mean_edit_magnitude": 1.2291,
+        "kl_divergence": 5.0163
+      },
+      {
+        "k_features": 8,
+        "mean_edit_magnitude": 1.586,
+        "kl_divergence": 4.5817
+      },
+      {
+        "k_features": 16,
+        "mean_edit_magnitude": 1.9979,
+        "kl_divergence": 3.6373
+      },
+      {
+        "k_features": 32,
+        "mean_edit_magnitude": 2.5005,
+        "kl_divergence": 1.5329
+      },
+      {
+        "k_features": 64,
+        "mean_edit_magnitude": 3.048,
+        "kl_divergence": 0.0053
+      },
+      {
+        "k_features": 128,
+        "mean_edit_magnitude": 3.5046,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 256,
+        "mean_edit_magnitude": 3.6511,
+        "kl_divergence": 0.0
+      }
+    ]
+  },
+  "arm_b": {
+    "sweep": [
+      {
+        "alpha": 0.0003,
+        "l0_sparsity": 179.65,
+        "unexplained_variance": 0.2453,
+        "dead_feature_pct": 69.01
+      },
+      {
+        "alpha": 0.00086,
+        "l0_sparsity": 170.78,
+        "unexplained_variance": 0.2615,
+        "dead_feature_pct": 68.49,
+        "steering_curve": [
+          {
+            "k_features": 1,
+            "mean_edit_magnitude": 0.3618,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 2,
+            "mean_edit_magnitude": 0.4755,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 4,
+            "mean_edit_magnitude": 0.6155,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 8,
+            "mean_edit_magnitude": 0.7839,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 16,
+            "mean_edit_magnitude": 0.984,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 32,
+            "mean_edit_magnitude": 1.2026,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 64,
+            "mean_edit_magnitude": 1.4212,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 128,
+            "mean_edit_magnitude": 1.566,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 256,
+            "mean_edit_magnitude": 1.5834,
+            "kl_divergence": 0.0
+          }
+        ]
+      },
+      {
+        "alpha": 0.002,
+        "l0_sparsity": 185.09,
+        "unexplained_variance": 0.2481,
+        "dead_feature_pct": 66.67
+      }
+    ],
+    "steering_curve": [
+      {
+        "k_features": 1,
+        "mean_edit_magnitude": 0.3618,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 2,
+        "mean_edit_magnitude": 0.4755,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 4,
+        "mean_edit_magnitude": 0.6155,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 8,
+        "mean_edit_magnitude": 0.7839,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 16,
+        "mean_edit_magnitude": 0.984,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 32,
+        "mean_edit_magnitude": 1.2026,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 64,
+        "mean_edit_magnitude": 1.4212,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 128,
+        "mean_edit_magnitude": 1.566,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 256,
+        "mean_edit_magnitude": 1.5834,
+        "kl_divergence": 0.0
+      }
+    ]
+  },
+  "arm_c": {
+    "sweep": [
+      {
+        "alpha": 0.0003,
+        "l0_sparsity": 175.68,
+        "unexplained_variance": 0.3342,
+        "dead_feature_pct": 69.66
+      },
+      {
+        "alpha": 0.00086,
+        "l0_sparsity": 181.39,
+        "unexplained_variance": 0.3131,
+        "dead_feature_pct": 67.45,
+        "steering_curve": [
+          {
+            "k_features": 1,
+            "mean_edit_magnitude": 0.2995,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 2,
+            "mean_edit_magnitude": 0.4051,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 4,
+            "mean_edit_magnitude": 0.5434,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 8,
+            "mean_edit_magnitude": 0.7089,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 16,
+            "mean_edit_magnitude": 0.9171,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 32,
+            "mean_edit_magnitude": 1.1562,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 64,
+            "mean_edit_magnitude": 1.3875,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 128,
+            "mean_edit_magnitude": 1.5468,
+            "kl_divergence": 0.0
+          },
+          {
+            "k_features": 256,
+            "mean_edit_magnitude": 1.5714,
+            "kl_divergence": 0.0
+          }
+        ]
+      },
+      {
+        "alpha": 0.002,
+        "l0_sparsity": 174.98,
+        "unexplained_variance": 0.3011,
+        "dead_feature_pct": 68.36
+      }
+    ],
+    "steering_curve": [
+      {
+        "k_features": 1,
+        "mean_edit_magnitude": 0.2995,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 2,
+        "mean_edit_magnitude": 0.4051,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 4,
+        "mean_edit_magnitude": 0.5434,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 8,
+        "mean_edit_magnitude": 0.7089,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 16,
+        "mean_edit_magnitude": 0.9171,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 32,
+        "mean_edit_magnitude": 1.1562,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 64,
+        "mean_edit_magnitude": 1.3875,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 128,
+        "mean_edit_magnitude": 1.5468,
+        "kl_divergence": 0.0
+      },
+      {
+        "k_features": 256,
+        "mean_edit_magnitude": 1.5714,
+        "kl_divergence": 0.0
+      }
+    ]
+  }
+}

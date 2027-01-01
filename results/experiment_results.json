@@ -1,0 +1,331 @@
+{
+  "cycles": [
+    {
+      "cycle": 1,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.4523,
+        "val_base_loss": 0.550646755695343,
+        "probe_overall_acc": 0.6874,
+        "probe_occupied_acc": 0.3737
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.3827,
+        "val_base_loss": 1.3851941061019897,
+        "probe_overall_acc": 0.6887,
+        "probe_occupied_acc": 0.3761
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 1.0,
+        "score_rate": 0.0003,
+        "white_score": 0.0005,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.375,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 1.3851941061019897,
+        "probe_overall_acc": 0.6887,
+        "probe_occupied_acc": 0.3761
+      }
+    },
+    {
+      "cycle": 2,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.6811,
+        "val_base_loss": 0.5206326985359192,
+        "probe_overall_acc": 0.6882,
+        "probe_occupied_acc": 0.3743
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0003,
+        "white_score": 0.0005,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.7135,
+        "val_base_loss": 0.6868028736114502,
+        "probe_overall_acc": 0.6828,
+        "probe_occupied_acc": 0.3661
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.8571,
+        "score_rate": 0.0002,
+        "white_score": 0.0,
+        "black_score": 0.0005,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.7416,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 0.6708524370193482,
+        "probe_overall_acc": 0.6837,
+        "probe_occupied_acc": 0.3674
+      }
+    },
+    {
+      "cycle": 3,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.7313,
+        "val_base_loss": 0.5097276413440704,
+        "probe_overall_acc": 0.6891,
+        "probe_occupied_acc": 0.3748
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0005,
+        "white_score": 0.001,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.2481,
+        "val_base_loss": 0.6931218528747558,
+        "probe_overall_acc": 0.6849,
+        "probe_occupied_acc": 0.3693
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.7143,
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.6416,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 0.646193220615387,
+        "probe_overall_acc": 0.6848,
+        "probe_occupied_acc": 0.3685
+      }
+    },
+    {
+      "cycle": 4,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.7594,
+        "val_base_loss": 0.5022323095798492,
+        "probe_overall_acc": 0.6887,
+        "probe_occupied_acc": 0.375
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0005,
+        "white_score": 0.0005,
+        "black_score": 0.0005,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "val_base_loss": 0.6921554851531982,
+        "probe_overall_acc": 0.6858,
+        "probe_occupied_acc": 0.3685
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.5714,
+        "score_rate": 0.0003,
+        "white_score": 0.0005,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0991,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 0.6301182246208191,
+        "probe_overall_acc": 0.6878,
+        "probe_occupied_acc": 0.3723
+      }
+    },
+    {
+      "cycle": 5,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.7576,
+        "val_base_loss": 0.49894882798194884,
+        "probe_overall_acc": 0.6887,
+        "probe_occupied_acc": 0.375
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0003,
+        "white_score": 0.0,
+        "black_score": 0.0005,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "val_base_loss": 0.6921554851531982,
+        "probe_overall_acc": 0.6858,
+        "probe_occupied_acc": 0.3685
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.4286,
+        "score_rate": 0.0002,
+        "white_score": 0.0005,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0196,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 0.6301182246208191,
+        "probe_overall_acc": 0.6878,
+        "probe_occupied_acc": 0.3723
+      }
+    },
+    {
+      "cycle": 6,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.7756,
+        "val_base_loss": 0.4897633159160614,
+        "probe_overall_acc": 0.6912,
+        "probe_occupied_acc": 0.3779
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "val_base_loss": 0.6939300107955932,
+        "probe_overall_acc": 0.6869,
+        "probe_occupied_acc": 0.3688
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.2857,
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 0.6162034511566162,
+        "probe_overall_acc": 0.6904,
+        "probe_occupied_acc": 0.3734
+      }
+    },
+    {
+      "cycle": 7,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.7881,
+        "val_base_loss": 0.48650700330734253,
+        "probe_overall_acc": 0.6911,
+        "probe_occupied_acc": 0.3784
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0003,
+        "white_score": 0.0005,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "val_base_loss": 0.6984539747238159,
+        "probe_overall_acc": 0.6881,
+        "probe_occupied_acc": 0.3681
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.1429,
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "scaffolding_brittleness_index": 1.0,
+        "val_base_loss": 0.6055347895622254,
+        "probe_overall_acc": 0.692,
+        "probe_occupied_acc": 0.375
+      }
+    },
+    {
+      "cycle": 8,
+      "arm_a": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "legality_rate": 0.7964,
+        "val_base_loss": 0.48067805647850037,
+        "probe_overall_acc": 0.6911,
+        "probe_occupied_acc": 0.3804
+      },
+      "arm_b": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "val_base_loss": 0.6987061071395874,
+        "probe_overall_acc": 0.6889,
+        "probe_occupied_acc": 0.3701
+      },
+      "arm_c": {
+        "elo": 800,
+        "tier_label": "Skill0_d1",
+        "p_scaffold": 0.0,
+        "score_rate": 0.0,
+        "white_score": 0.0,
+        "black_score": 0.0,
+        "unassisted_score_rate": 0.0,
+        "unassisted_legality_rate": 0.0,
+        "scaffolding_brittleness_index": 0.0,
+        "val_base_loss": 0.5954575753211975,
+        "probe_overall_acc": 0.6927,
+        "probe_occupied_acc": 0.3757
+      }
+    }
+  ],
+  "min_uci_elo": 1320,
+  "arm_a_tier": 0,
+  "arm_b_tier": 0,
+  "arm_c_tier": 0,
+  "arm_a_elo": 800,
+  "arm_b_elo": 800,
+  "arm_c_elo": 800
+}
