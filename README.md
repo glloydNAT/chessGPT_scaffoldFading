@@ -4,6 +4,8 @@ A nanoGPT-based experimental repository for studying **internal world-model emer
 
 Starting from a single shared ~3.2M-parameter base checkpoint pretrained on high-Elo Lichess games, the pipeline forks into three parallel experimental arms trained against a Stockfish curriculum ladder and evaluated on equal footing without external aids.
 
+**Paper:** [Lloyd (2026) — Scaffold Fading in Chess Transformers (PDF)](docs/Lloyd%20%282026%29_scaffold-fading-chess-transformers.pdf)
+
 ![ChessGPT Experiment Dashboard](plots/chessgpt_dashboard.png)
 
 ---
@@ -112,6 +114,8 @@ chessGPT_scaffoldFading/
 │   ├── probe_layers.json
 │   ├── intervention_results.json
 │   └── sae_results.json
+├── docs/                          # Project paper / report
+│   └── Lloyd (2026)_scaffold-fading-chess-transformers.pdf
 └── plots/                         # Generated PNG visualizations
 ```
 
